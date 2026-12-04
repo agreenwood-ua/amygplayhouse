@@ -1,32 +1,31 @@
-# amygplayhouse
-Wake the Grumbleroo
+# Wake the Grumbleroo
+<img width="2400" height="1200" alt="image" src="https://github.com/user-attachments/assets/f191521c-03c7-47eb-93ef-a53e3ed2cbf1" />
 
-A silly cooperative game for the whole family. Grumbleroo is a very sleepy monster, and everyone works together to wake him up by doing goofy challenges. Nobody wins or loses: the monster always wakes up, and then there is a dance party.
+![A sleepy orange monster in a pink nightcap and blanket snores under paper party flags, next to the game's title.](cover.png)
 
-Built for a Christmas gathering with kids from toddler to age 10 and a room full of adults, but it works any time of year. Holiday challenges can be switched off.
+A silly team game for families and groups, where everyone does goofy challenges together to wake up a sleeping monster.
 
-Play it
+## Play it
 
-Open the game here: https://agreenwood-ua.github.io/amygplayhouse/
+Open the game here: [https://YOUR-USERNAME.github.io/YOUR-REPO/](https://agreenwood-ua.github.io/amygplayhouse/)
 
-Best on a TV or laptop that everyone can see, or pass a phone around. Tap the start button yourself first so the sound can play.
+You need a phone or a computer with a web browser. It is made for a big group, and a smaller group works too. The pairs and teams cards need at least four people.
 
-How it works
-The screen shows a challenge. Someone reads it out loud.
-Everyone does it together, then picks how silly it was.
-Each pick wakes Grumbleroo up a little more.
-After the last round, everyone shouts "WAKE UP, GRUMBLEROO!" and the dance party starts, with surprise freeze moments.
+## How to play
 
-Challenges are sorted by who plays: everyone, grown-ups only, kids only, the littlest one leads, pairs, and two teams. No props needed.
+1. Pick a game length: quick (8 rounds), normal (12) or long (16). You can turn holiday challenges off.
+2. Tap "Start the silliness." A challenge card appears. Someone reads it out loud.
+3. Tap "GO!" A timer counts down while everyone does the challenge together.
+4. Pick how silly it was. Each pick wakes Grumbleroo up a little more. Tap "Swap card" if a challenge does not work for your group.
+5. After the last round, count down from 3 and shout "Wake up, Grumbleroo!" Then tap the button.
+6. Dance with Grumbleroo. When the screen says freeze, everyone freezes until the countdown ends.
 
-Run it yourself
+## Play test log
 
-The whole game is one file: index.html. Download it and open it in any browser. There is nothing to install and no internet connection is needed.
+| Round | Who played | Where they got stuck | What I changed |
+| --- | --- | --- | --- |
+| 1 | | | |
 
-Make it your own
+## Made with
 
-Open index.html in a text editor and look for the list that starts with const RAW=[. Each line is one challenge: who plays, an emoji, a title, the instructions, and the number of seconds. Add your own family jokes or change the wording.
-
-Privacy
-
-The game collects nothing. There are no accounts, no tracking, and no network requests. Everything runs in your browser.
+Built with Claude in Vibe Coding for Nonprofits, a Whole Whale × Meet the Moment accelerator.
