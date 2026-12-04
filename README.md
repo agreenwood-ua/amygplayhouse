@@ -7,7 +7,7 @@ Built for a Christmas gathering with kids from toddler to age 10 and a room full
 
 Play it
 
-Open the game here: https://YOUR-USERNAME.github.io/YOUR-REPO/
+Open the game here: https://agreenwood-ua.github.io/amygplayhouse/
 
 Best on a TV or laptop that everyone can see, or pass a phone around. Tap the start button yourself first so the sound can play.
 
