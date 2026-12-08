@@ -7,7 +7,7 @@ A silly team game for families and groups, where everyone does goofy challenges 
 
 ## Play it
 
-Open the game here: [https://YOUR-USERNAME.github.io/YOUR-REPO/](https://agreenwood-ua.github.io/amygplayhouse/)
+Open the game here: [https://agreenwood-ua.github.io/amygplayhouse/](https://agreenwood-ua.github.io/amygplayhouse/)
 
 You need a phone or a computer with a web browser. It is made for a big group, and a smaller group works too. The pairs and teams cards need at least four people.
 
